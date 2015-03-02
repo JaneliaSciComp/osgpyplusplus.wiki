@@ -5,3 +5,7 @@ This means the class you are trying to use has not been wrapped in osgpyplusplus
   1.  Does osgpyplusplus/src/modules/osg<module_name>/wrap_osg<module_name>.h #include the necessary header file? If not, #include the needed header file, rerun cmake, and rebuild osgpyplusplus
   2.  If the needed headers are there, perhaps the class is excluded in osgpyplusplus/src/modules/osg<module_name>/wrap_module.py. Include the class you need, which may require adding some special handling code to make the wrapping work. Examine the various "wrap_module.py" files for examples of special handling.
 
+* Build error: **\<something about undefined destructor\>**
+  1. Find the offending class method by examining the wrapper file line mentioned in the final block of the error message.
+  2. Identify the const-reference argument that is causing the trouble.
+  3. Add a call to hack_osg_arg(...) in the appropriate wrap_module.py file.
