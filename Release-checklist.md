@@ -8,3 +8,4 @@
 * Push code to github, remember to "Include Tags"
 * Publish release at github
   * Including binary installer
+* Increment version number for next time
