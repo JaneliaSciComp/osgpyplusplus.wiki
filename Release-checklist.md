@@ -2,7 +2,7 @@
 * Commit all changes
 * Set tag at current revision
 
-> python setup.py bdist_wininst
+> % python setup.py bdist_wininst
 
 * Commit code to github
 * Publish release at github
