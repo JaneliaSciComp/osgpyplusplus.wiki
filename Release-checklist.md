@@ -5,6 +5,6 @@
 > % python setup.py bdist_wininst
 
 * Test the new binaries
-* Commit code to github
+* Push code to github, remember to "Include Tags"
 * Publish release at github
   * Including binary installer
