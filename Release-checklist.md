@@ -4,6 +4,7 @@
 * Set tag at current revision
 
 > % cd build_cmake/stage
+
 > % python setup.py bdist_wininst
 
 * Test the new binaries
