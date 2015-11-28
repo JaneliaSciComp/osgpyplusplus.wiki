@@ -21,7 +21,11 @@ Build and install OpenSceneGraph
 If you will be modifying and rebuilding the OSG/C++/Python bindings:
 *   Install GCCXML
 *   Set GCCXML_COMPILER environment variable to the correct value (msvc9 on Windows for Python 2.7)
-*   install pygccxml python module
-*   install pyplusplus python module
+*   install pygccxml python module, and pyplusplus python module
+  * svn checkout svn://svn.code.sf.net/p/pygccxml/svn/ pygccxml-svn
+  * cd pygccxml-svn/gccxml_dev
+  * setup.py install
+  * cd ../pyplusplus_dev
+  * setup.py install
 
 [Many more steps need to be documented here...]
