@@ -1,7 +1,7 @@
 Install CMake (maybe version 2.8)
 
 On windows:
-  Install Visual Studio 9/2008 (or whatever your version of python requires)
+  Install Visual Studio 9/2008 (or whatever your version of python requires) http://aka.ms/vcpython27 
 
 Build and install Boost
 On windows:
